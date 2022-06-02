@@ -41,7 +41,7 @@ Warn a user about breaking changes here.
 
 ```
 
-See release notes [in v1.6.0][5] and in [tarantool-python][6] as an examples. Set 'Release title' to a new release version number, and set 'This is a pre-release' checkbox. Feel free to share release notes draft with teammates to get valuable feedback.
+See release notes [in v1.6.0][5] and in [tarantool-python][6] as examples. Set 'Release title' to a new release version number, and set 'This is a pre-release' checkbox. Feel free to share release notes draft with teammates to get valuable feedback.
 
 * Get an LGTM for a pull request with updated changelog and merge it to a master branch.
 * Pull master branch and create [annotated tag with release version number][7]: `git tag -a --cleanup=verbatim vX.Y.Z` ([why vX.Y.Z][8]). Annotate is used for convenience and is usually containing release notes. Push changes: `git push origin vX.Y.Z`. Or, in case of any error, remove them and proceed again: `git tag -d vX.Y.Z`. It is okay to remove a Git tag right after pushing, but do not delete version tags from your repo after some time. If you find a bug or a security issue with a version, release a new version. In short: "Фарш невозможно провернуть назад". If people depend on a version that you have deleted, their builds may fail.
