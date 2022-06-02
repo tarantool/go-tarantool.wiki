@@ -41,10 +41,10 @@ Warn a user about breaking changes here.
 
 ```
 
-See [release notes in v1.6.0][5] as an example. Set 'Release title' to a new release version number, and set 'This is a pre-release' checkbox. Feel free to share release notes draft with teammates to get valuable feedback.
+See release notes [in v1.6.0][5] and in [tarantool-python][6] as an examples. Set 'Release title' to a new release version number, and set 'This is a pre-release' checkbox. Feel free to share release notes draft with teammates to get valuable feedback.
 
 * Get an LGTM for a pull request with updated changelog and merge it to a master branch.
-* Pull master branch and create [annotated tag with release version number][6]: `git tag -a --cleanup=verbatim vX.Y.Z` ([why vX.Y.Z][7]). Annotate is used for convenience and is usually containing release notes. Push changes: `git push origin vX.Y.Z`. Or, in case of any error, remove them and proceed again: `git tag -d vX.Y.Z`. It is okay to remove a Git tag right after pushing, but do not delete version tags from your repo after some time. If you find a bug or a security issue with a version, release a new version. In short: "Фарш невозможно провернуть назад". If people depend on a version that you have deleted, their builds may fail.
+* Pull master branch and create [annotated tag with release version number][7]: `git tag -a --cleanup=verbatim vX.Y.Z` ([why vX.Y.Z][8]). Annotate is used for convenience and is usually containing release notes. Push changes: `git push origin vX.Y.Z`. Or, in case of any error, remove them and proceed again: `git tag -d vX.Y.Z`. It is okay to remove a Git tag right after pushing, but do not delete version tags from your repo after some time. If you find a bug or a security issue with a version, release a new version. In short: "Фарш невозможно провернуть назад". If people depend on a version that you have deleted, their builds may fail.
 * You can run `go list -m github.com/tarantool/go-tarantool@vX.Y.Z` to confirm the latest version is available. If you don’t see the latest version immediately, and you’re using the Go module proxy (the default since Go 1.13), try again in a few minutes to give the proxy time to load the new version.
 * Set a proper Git tag in release draft, remove 'This is pre-release' and publish release.
 * Send request for announcing to the Tarantool's marketing team.
@@ -56,5 +56,6 @@ See [release notes in v1.6.0][5] as an example. Set 'Release title' to a new rel
 [3]: https://semver.org/spec/v2.0.0.html
 [4]: https://github.com/tarantool/go-tarantool/releases/new
 [5]: https://github.com/tarantool/go-tarantool/releases/tag/v1.6.0
-[6]: https://go.dev/blog/publishing-go-modules
-[7]: https://dave.cheney.net/2016/06/24/gophers-please-tag-your-releases
+[6]: https://github.com/tarantool/tarantool-python/releases/tag/0.8.0
+[7]: https://go.dev/blog/publishing-go-modules
+[8]: https://dave.cheney.net/2016/06/24/gophers-please-tag-your-releases
